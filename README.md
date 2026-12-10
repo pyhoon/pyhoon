@@ -56,6 +56,15 @@ Here are some ideas to get you started:
 - 🦆 My avatar depicts cross-platform development solution
 ---
 
+### ☕ Sponsor
+
+If my works save you time, you can support ongoing development:
+
+[![PayPal](https://img.shields.io/badge/PayPal-donate-00457C?style=flat-square&logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/aeric80)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-support-FF5E5B?style=flat-square&logo=kofi&logoColor=white)](https://ko-fi.com/aeric80)
+
+---
+
 <div align="center">🌱 I believe software should <b>empower people</b>, streamline work, and spark joy.</div>
 <p align="center">
   <b>“Let’s build software for a better work and life — together!”</b>
