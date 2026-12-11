@@ -23,7 +23,7 @@ Here are some ideas to get you started:
 </p>
 
 <p align="center">
-  <a href="https://pyhoon.github.io/CodeHub/"><img src="https://img.shields.io/badge/CodeHub-176%20projects-2EA44F?style=flat-square" alt="CodeHub: 176 projects"></a>
+  <a href="https://pyhoon.github.io/CodeHub/"><img src="https://img.shields.io/badge/CodeHub-179%20projects-2EA44F?style=flat-square" alt="CodeHub: 179 projects"></a>
 </p>
 
 ---
@@ -38,7 +38,7 @@ Here are some ideas to get you started:
 
 ### 🌈 Featured Projects
 
-- [CodeHub](https://github.com/pyhoon/CodeHub): Catalog of 176 B4X and cross-platform libraries, tools, templates, and starter kits — [browse the live catalog](https://pyhoon.github.io/CodeHub/)
+- [CodeHub](https://github.com/pyhoon/CodeHub): Catalog of 179 B4X and cross-platform libraries, tools, templates, and starter kits — [browse the live catalog](https://pyhoon.github.io/CodeHub/)
 - [pakai-server-b4j](https://github.com/pyhoon/pakai-server-b4j): Full-stack web development framework
 - [MiniORMUtils-B4X](https://github.com/pyhoon/MiniORMUtils-B4X): Object–relational mapping library (SQLite/MariaDB/MySQL)
 - [lhdn-einvoice-api-client-b4x](https://github.com/pyhoon/lhdn-einvoice-api-client-b4x): LHDN Malaysia e-Invoice API Clients (Android/iOS/Desktop)
