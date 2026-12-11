@@ -22,19 +22,25 @@ Here are some ideas to get you started:
   <i>Building software that improves work and life</i>
 </p>
 
+<p align="center">
+  <a href="https://pyhoon.github.io/CodeHub/"><img src="https://img.shields.io/badge/CodeHub-176%20projects-2EA44F?style=flat-square" alt="CodeHub: 176 projects"></a>
+</p>
+
 ---
 
 ### 🚀 About Me
 
-- 🤓 **Personality:** [INFP-T (Mediator)](https://www.16personalities.com)
+- 🤓 **Personality:** [INFP-T (Mediator)](https://www.16personalities.com/infp-personality)
 - 🛠️ **Tech Stack:** [B4X](https://www.b4x.com), [Alpine](https://alpinejs.dev), [Tailwind](https://tailwindcss.com), [HTMX](https://htmx.org) (BATH)
 - 💡 **Experience:** 24+ years Software Developer & 12+ years One-Man Company
+
 ---
 
 ### 🌈 Featured Projects
 
-- [pakai-server-b4j](https://github.com/pyhoon/pakai-server-b4j): Full stack web development framework
-- [miniormutils-b4x](https://github.com/pyhoon/MiniORMUtils-B4X): Object–relational mapping library (SQLite/MariaDB/MySQL)
+- [CodeHub](https://github.com/pyhoon/CodeHub): Catalog of 176 B4X and cross-platform libraries, tools, templates, and starter kits — [browse the live catalog](https://pyhoon.github.io/CodeHub/)
+- [pakai-server-b4j](https://github.com/pyhoon/pakai-server-b4j): Full-stack web development framework
+- [MiniORMUtils-B4X](https://github.com/pyhoon/MiniORMUtils-B4X): Object–relational mapping library (SQLite/MariaDB/MySQL)
 - [lhdn-einvoice-api-client-b4x](https://github.com/pyhoon/lhdn-einvoice-api-client-b4x): LHDN Malaysia e-Invoice API Clients (Android/iOS/Desktop)
 
 ---
@@ -54,6 +60,7 @@ Here are some ideas to get you started:
 - 🍜 Food lover, avid traveler, movie & music fan
 - 👨‍🏫 Love teaching, sharing, and meeting new friends
 - 🦆 My avatar depicts cross-platform development solution
+
 ---
 
 ### ☕ Sponsor
